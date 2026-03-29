@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.375rem;
+
+    /* Warm ivory background: #F4F1EA */
+    --background: 0.962 0.012 88;
+    /* Near-black foreground: #1C1C1C */
+    --foreground: 0.17 0 0;
+    /* White card */
+    --card: 1 0 0;
+    --card-foreground: 0.17 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.17 0 0;
+    /* Primary = muted teal: #2F6F76 */
+    --primary: 0.48 0.07 196;
+    --primary-foreground: 0.99 0 0;
+    /* Secondary */
+    --secondary: 0.94 0.012 88;
+    --secondary-foreground: 0.17 0 0;
+    /* Muted: charcoal gray #4A4A4A */
+    --muted: 0.94 0.012 88;
+    --muted-foreground: 0.42 0 0;
+    /* Accent: slightly warm */
+    --accent: 0.94 0.012 88;
+    --accent-foreground: 0.17 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border: light gray #D9D6CF */
+    --border: 0.87 0.01 90;
+    --input: 0.87 0.01 90;
+    --ring: 0.48 0.07 196;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.962 0.012 88;
+    --sidebar-foreground: 0.17 0 0;
+    --sidebar-primary: 0.48 0.07 196;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.94 0.012 88;
+    --sidebar-accent-foreground: 0.17 0 0;
+    --sidebar-border: 0.87 0.01 90;
+    --sidebar-ring: 0.48 0.07 196;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", sans-serif;
+  }
+}
